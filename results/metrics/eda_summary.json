@@ -1,0 +1,196 @@
+{
+  "cleaning": {
+    "raw_rows": 28619,
+    "raw_class_counts": {
+      "0": 14985,
+      "1": 13634
+    },
+    "empty_removed": 0,
+    "conflicting_removed": 0,
+    "exact_duplicates_removed": 116,
+    "clean_rows": 28503,
+    "clean_class_counts": {
+      "0": 14951,
+      "1": 13552
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 19952,
+      "sarcastic": 9486,
+      "non_sarcastic": 10466
+    },
+    "val": {
+      "rows": 4275,
+      "sarcastic": 2033,
+      "non_sarcastic": 2242
+    },
+    "test": {
+      "rows": 4276,
+      "sarcastic": 2033,
+      "non_sarcastic": 2243
+    }
+  },
+  "word_length_overall": {
+    "mean": 10.06,
+    "median": 10.0,
+    "std": 3.39,
+    "min": 2,
+    "p95": 16.0,
+    "p99": 19.0,
+    "max": 151
+  },
+  "char_length_overall": {
+    "mean": 62.38,
+    "median": 62.0,
+    "std": 20.7,
+    "min": 7,
+    "p95": 96.0,
+    "p99": 115.0,
+    "max": 926
+  },
+  "word_length_by_class": {
+    "non_sarcastic": {
+      "mean": 9.82,
+      "median": 10.0,
+      "std": 2.88,
+      "min": 2,
+      "p95": 14.0,
+      "p99": 17.0,
+      "max": 38
+    },
+    "sarcastic": {
+      "mean": 10.32,
+      "median": 10.0,
+      "std": 3.85,
+      "min": 2,
+      "p95": 17.0,
+      "p99": 19.49,
+      "max": 151
+    }
+  },
+  "top_sarcastic_ngrams": [
+    {
+      "ngram": "area man",
+      "log_odds": 5.3
+    },
+    {
+      "ngram": "fucking",
+      "log_odds": 4.328
+    },
+    {
+      "ngram": "shit",
+      "log_odds": 4.105
+    },
+    {
+      "ngram": "area",
+      "log_odds": 3.861
+    },
+    {
+      "ngram": "apartment",
+      "log_odds": 3.818
+    },
+    {
+      "ngram": "onion",
+      "log_odds": 3.818
+    },
+    {
+      "ngram": "clearly",
+      "log_odds": 3.794
+    },
+    {
+      "ngram": "area woman",
+      "log_odds": 3.718
+    },
+    {
+      "ngram": "fuck",
+      "log_odds": 3.546
+    },
+    {
+      "ngram": "report num",
+      "log_odds": 3.546
+    },
+    {
+      "ngram": "realizes",
+      "log_odds": 3.514
+    },
+    {
+      "ngram": "unable",
+      "log_odds": 3.447
+    },
+    {
+      "ngram": "unable to",
+      "log_odds": 3.447
+    },
+    {
+      "ngram": "can believe",
+      "log_odds": 3.412
+    },
+    {
+      "ngram": "excited to",
+      "log_odds": 3.376
+    }
+  ],
+  "top_non_sarcastic_ngrams": [
+    {
+      "ngram": "num things",
+      "log_odds": -4.079
+    },
+    {
+      "ngram": "huffpost",
+      "log_odds": -3.791
+    },
+    {
+      "ngram": "morning email",
+      "log_odds": -3.658
+    },
+    {
+      "ngram": "kardashian",
+      "log_odds": -3.558
+    },
+    {
+      "ngram": "trans",
+      "log_odds": -3.504
+    },
+    {
+      "ngram": "the first",
+      "log_odds": -3.504
+    },
+    {
+      "ngram": "donald trump",
+      "log_odds": -3.479
+    },
+    {
+      "ngram": "the gop",
+      "log_odds": -3.475
+    },
+    {
+      "ngram": "num reasons",
+      "log_odds": -3.386
+    },
+    {
+      "ngram": "jenner",
+      "log_odds": -3.386
+    },
+    {
+      "ngram": "here why",
+      "log_odds": -3.354
+    },
+    {
+      "ngram": "the world",
+      "log_odds": -3.332
+    },
+    {
+      "ngram": "here what",
+      "log_odds": -3.321
+    },
+    {
+      "ngram": "how the",
+      "log_odds": -3.321
+    },
+    {
+      "ngram": "you need",
+      "log_odds": -3.304
+    }
+  ]
+}

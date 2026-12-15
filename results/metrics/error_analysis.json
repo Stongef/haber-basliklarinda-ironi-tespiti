@@ -1,0 +1,594 @@
+{
+  "reference_model": "RoBERTa Full FT",
+  "summary_counts": {
+    "total_test": 4276,
+    "ref_false_positives": 106,
+    "ref_false_negatives": 171,
+    "mlp_wrong_deep_right_count": 210,
+    "full_ft_vs_lora_disagreement_count": 260
+  },
+  "top_false_positives": [
+    {
+      "index": 1142,
+      "headline": "microsoft unveils next best thing to teleportation",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.9616,
+        "BiLSTM": 0.9999,
+        "BiLSTM + Attention": 0.9999,
+        "RoBERTa + LoRA": 0.9872,
+        "RoBERTa Full FT": 0.9998
+      }
+    },
+    {
+      "index": 254,
+      "headline": "tesla announces major upgrade to original roadster",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.7372,
+        "BiLSTM": 0.9538,
+        "BiLSTM + Attention": 0.9978,
+        "RoBERTa + LoRA": 0.9869,
+        "RoBERTa Full FT": 0.9998
+      }
+    },
+    {
+      "index": 101,
+      "headline": "peter dinklage might've spit his gum into wife's mouth before accepting his emmy",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.7229,
+        "BiLSTM": 0.1323,
+        "BiLSTM + Attention": 0.2189,
+        "RoBERTa + LoRA": 0.9292,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 3746,
+      "headline": "new anti-drug campaign thinks emojis will finally get teens to listen",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.9326,
+        "BiLSTM": 0.9996,
+        "BiLSTM + Attention": 0.8994,
+        "RoBERTa + LoRA": 0.7131,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 3887,
+      "headline": "kitten valiantly attempts high five",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.4784,
+        "BiLSTM": 0.8797,
+        "BiLSTM + Attention": 0.5758,
+        "RoBERTa + LoRA": 0.9974,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 3079,
+      "headline": "pope francis thinks you spend too much time on facebook",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.957,
+        "BiLSTM": 0.9991,
+        "BiLSTM + Attention": 0.9961,
+        "RoBERTa + LoRA": 0.0246,
+        "RoBERTa Full FT": 0.9996
+      }
+    },
+    {
+      "index": 2083,
+      "headline": "librarian who amassed millions by living humbly leaves entire fortune to college",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.9638,
+        "BiLSTM": 1.0,
+        "BiLSTM + Attention": 0.997,
+        "RoBERTa + LoRA": 0.9808,
+        "RoBERTa Full FT": 0.9996
+      }
+    },
+    {
+      "index": 2123,
+      "headline": "urine-proof paint returns fire on peeing perps",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.6535,
+        "BiLSTM": 0.9845,
+        "BiLSTM + Attention": 0.957,
+        "RoBERTa + LoRA": 0.9346,
+        "RoBERTa Full FT": 0.9996
+      }
+    },
+    {
+      "index": 24,
+      "headline": "sean spicer finally calls it quits after 6 months of humiliations",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.856,
+        "BiLSTM": 0.4136,
+        "BiLSTM + Attention": 0.3587,
+        "RoBERTa + LoRA": 0.6791,
+        "RoBERTa Full FT": 0.9994
+      }
+    },
+    {
+      "index": 3734,
+      "headline": "utah adopts nation's strictest drunk driving law",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.9773,
+        "BiLSTM": 0.9952,
+        "BiLSTM + Attention": 0.9997,
+        "RoBERTa + LoRA": 0.2633,
+        "RoBERTa Full FT": 0.9994
+      }
+    },
+    {
+      "index": 1080,
+      "headline": "'time for japan to get more involved in the middle east,' says mp taro kono",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.4994,
+        "BiLSTM": 0.0988,
+        "BiLSTM + Attention": 0.0231,
+        "RoBERTa + LoRA": 0.8772,
+        "RoBERTa Full FT": 0.9991
+      }
+    },
+    {
+      "index": 3050,
+      "headline": "afghan president ashraf ghani offers to recognize taliban as legitimate political group",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.6284,
+        "BiLSTM": 0.1428,
+        "BiLSTM + Attention": 0.7732,
+        "RoBERTa + LoRA": 0.0478,
+        "RoBERTa Full FT": 0.9991
+      }
+    }
+  ],
+  "top_false_negatives": [
+    {
+      "index": 2780,
+      "headline": "it's shark week!",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0389,
+        "BiLSTM": 0.0005,
+        "BiLSTM + Attention": 0.0007,
+        "RoBERTa + LoRA": 0.0018,
+        "RoBERTa Full FT": 0.0003
+      }
+    },
+    {
+      "index": 4002,
+      "headline": "doctors to exercising seniors: don't bother",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0781,
+        "BiLSTM": 0.0012,
+        "BiLSTM + Attention": 0.2783,
+        "RoBERTa + LoRA": 0.1026,
+        "RoBERTa Full FT": 0.0003
+      }
+    },
+    {
+      "index": 765,
+      "headline": "check it out: deer",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.8077,
+        "BiLSTM": 0.0001,
+        "BiLSTM + Attention": 0.0103,
+        "RoBERTa + LoRA": 0.0041,
+        "RoBERTa Full FT": 0.0003
+      }
+    },
+    {
+      "index": 867,
+      "headline": "lawn mower injured in rand paul attack returns to work",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.8232,
+        "BiLSTM": 0.9863,
+        "BiLSTM + Attention": 0.9412,
+        "RoBERTa + LoRA": 0.0246,
+        "RoBERTa Full FT": 0.0003
+      }
+    },
+    {
+      "index": 598,
+      "headline": "trump retweets video from anti-muslim hate group",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.014,
+        "BiLSTM": 0.0,
+        "BiLSTM + Attention": 0.0003,
+        "RoBERTa + LoRA": 0.0021,
+        "RoBERTa Full FT": 0.0003
+      }
+    },
+    {
+      "index": 8,
+      "headline": "ann coulter attacks trump for cowardly backing down from full on race war",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.2053,
+        "BiLSTM": 0.0001,
+        "BiLSTM + Attention": 0.032,
+        "RoBERTa + LoRA": 0.0183,
+        "RoBERTa Full FT": 0.0004
+      }
+    },
+    {
+      "index": 4175,
+      "headline": "man captures ross perot, is granted three wishes",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.3413,
+        "BiLSTM": 0.0391,
+        "BiLSTM + Attention": 0.2092,
+        "RoBERTa + LoRA": 0.041,
+        "RoBERTa Full FT": 0.0004
+      }
+    },
+    {
+      "index": 940,
+      "headline": "those we lost in 2011",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.2184,
+        "BiLSTM": 0.0001,
+        "BiLSTM + Attention": 0.0018,
+        "RoBERTa + LoRA": 0.0003,
+        "RoBERTa Full FT": 0.0004
+      }
+    },
+    {
+      "index": 522,
+      "headline": "google's 9/11 homepage design stirs controversy",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0937,
+        "BiLSTM": 0.0027,
+        "BiLSTM + Attention": 0.0186,
+        "RoBERTa + LoRA": 0.0053,
+        "RoBERTa Full FT": 0.0004
+      }
+    },
+    {
+      "index": 3644,
+      "headline": "gary cohn resigns in protest of trump's bigoted comments towards aluminum",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0166,
+        "BiLSTM": 0.0004,
+        "BiLSTM + Attention": 0.0004,
+        "RoBERTa + LoRA": 0.002,
+        "RoBERTa Full FT": 0.0004
+      }
+    },
+    {
+      "index": 3447,
+      "headline": "ohio state hires jim tressel as head football coach",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.1378,
+        "BiLSTM": 0.0001,
+        "BiLSTM + Attention": 0.0086,
+        "RoBERTa + LoRA": 0.0633,
+        "RoBERTa Full FT": 0.0004
+      }
+    },
+    {
+      "index": 1939,
+      "headline": "golden retriever mauls 5 in huge victory for pitbull apologists",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.4539,
+        "BiLSTM": 0.9617,
+        "BiLSTM + Attention": 0.8739,
+        "RoBERTa + LoRA": 0.0141,
+        "RoBERTa Full FT": 0.0004
+      }
+    }
+  ],
+  "mlp_wrong_deep_right": [
+    {
+      "index": 1850,
+      "headline": "breaking: can anyone ever truly know anything? what is the truth?",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0356,
+        "BiLSTM": 0.9999,
+        "BiLSTM + Attention": 0.9603,
+        "RoBERTa + LoRA": 0.1019,
+        "RoBERTa Full FT": 0.9993
+      }
+    },
+    {
+      "index": 4065,
+      "headline": "gop voters: 'can we see what it looks like with huntsman and perry again?'",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0382,
+        "BiLSTM": 0.9488,
+        "BiLSTM + Attention": 0.6186,
+        "RoBERTa + LoRA": 0.9867,
+        "RoBERTa Full FT": 0.9975
+      }
+    },
+    {
+      "index": 942,
+      "headline": "we tested the new 'tearless' onions to see if they really work",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.9597,
+        "BiLSTM": 0.0124,
+        "BiLSTM + Attention": 0.0553,
+        "RoBERTa + LoRA": 0.001,
+        "RoBERTa Full FT": 0.0005
+      }
+    },
+    {
+      "index": 4185,
+      "headline": "north carolina voter in heavily gerrymandered district somehow voting for montana senate, mayor of phoenix",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0413,
+        "BiLSTM": 0.0012,
+        "BiLSTM + Attention": 0.7612,
+        "RoBERTa + LoRA": 0.9772,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 1764,
+      "headline": "nation just goes ahead and decides 'freedom prevails over hate' is lesson of 9/11",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0479,
+        "BiLSTM": 0.8564,
+        "BiLSTM + Attention": 0.9937,
+        "RoBERTa + LoRA": 0.9779,
+        "RoBERTa Full FT": 0.9992
+      }
+    },
+    {
+      "index": 3237,
+      "headline": "safeguarding the well-being of children",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.9487,
+        "BiLSTM": 0.0376,
+        "BiLSTM + Attention": 0.2858,
+        "RoBERTa + LoRA": 0.0031,
+        "RoBERTa Full FT": 0.0003
+      }
+    },
+    {
+      "index": 881,
+      "headline": "stop fighting for overhead bin space already",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.9443,
+        "BiLSTM": 0.9919,
+        "BiLSTM + Attention": 0.1895,
+        "RoBERTa + LoRA": 0.0439,
+        "RoBERTa Full FT": 0.0005
+      }
+    },
+    {
+      "index": 2284,
+      "headline": "'i can't do this again,' shaking, sweating donald trump says after nervously vomiting before rally",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0613,
+        "BiLSTM": 0.7653,
+        "BiLSTM + Attention": 0.6981,
+        "RoBERTa + LoRA": 0.9141,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 1328,
+      "headline": "wheelchair basketball game enjoyed for all the wrong reasons",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.062,
+        "BiLSTM": 0.7057,
+        "BiLSTM + Attention": 0.9752,
+        "RoBERTa + LoRA": 0.8426,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 1660,
+      "headline": "congress repairs to parlor to hear rep. carolyn maloney play the recorder",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0738,
+        "BiLSTM": 0.9511,
+        "BiLSTM + Attention": 0.9702,
+        "RoBERTa + LoRA": 0.9949,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 3445,
+      "headline": "'batman v. superman' promotion urges filmgoers to just get this over with",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0815,
+        "BiLSTM": 0.9194,
+        "BiLSTM + Attention": 0.9097,
+        "RoBERTa + LoRA": 0.9653,
+        "RoBERTa Full FT": 0.9997
+      }
+    },
+    {
+      "index": 2146,
+      "headline": "al franken: 'i'm deeply sorry for my hilarious actions'",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0832,
+        "BiLSTM": 0.8255,
+        "BiLSTM + Attention": 0.9656,
+        "RoBERTa + LoRA": 0.7619,
+        "RoBERTa Full FT": 0.9989
+      }
+    }
+  ],
+  "full_ft_vs_lora_disagreements": [
+    {
+      "index": 692,
+      "headline": "everything that's wrong with business in america given promotion",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.4702,
+        "BiLSTM": 0.0399,
+        "BiLSTM + Attention": 0.419,
+        "RoBERTa + LoRA": 0.0023,
+        "RoBERTa Full FT": 0.9983
+      }
+    },
+    {
+      "index": 2641,
+      "headline": "prego marketing new marinara as 'the premiere sauce for the #metoo moment'",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.5967,
+        "BiLSTM": 0.992,
+        "BiLSTM + Attention": 0.6423,
+        "RoBERTa + LoRA": 0.0116,
+        "RoBERTa Full FT": 0.996
+      }
+    },
+    {
+      "index": 1013,
+      "headline": "historical archives: a salt cake recipe",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.8804,
+        "BiLSTM": 0.9999,
+        "BiLSTM + Attention": 0.9354,
+        "RoBERTa + LoRA": 0.0183,
+        "RoBERTa Full FT": 0.9993
+      }
+    },
+    {
+      "index": 2261,
+      "headline": "historical archives: a jest for you",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.9258,
+        "BiLSTM": 0.9998,
+        "BiLSTM + Attention": 0.9514,
+        "RoBERTa + LoRA": 0.0203,
+        "RoBERTa Full FT": 0.9995
+      }
+    },
+    {
+      "index": 2322,
+      "headline": "george clinton, della reese meet to discuss key hairstyle issues",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.5217,
+        "BiLSTM": 0.9975,
+        "BiLSTM + Attention": 0.8569,
+        "RoBERTa + LoRA": 0.0186,
+        "RoBERTa Full FT": 0.9973
+      }
+    },
+    {
+      "index": 2254,
+      "headline": "historical archives: the twenty top-most books in print at present",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.877,
+        "BiLSTM": 0.9997,
+        "BiLSTM + Attention": 0.9977,
+        "RoBERTa + LoRA": 0.0224,
+        "RoBERTa Full FT": 0.9996
+      }
+    },
+    {
+      "index": 3079,
+      "headline": "pope francis thinks you spend too much time on facebook",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.957,
+        "BiLSTM": 0.9991,
+        "BiLSTM + Attention": 0.9961,
+        "RoBERTa + LoRA": 0.0246,
+        "RoBERTa Full FT": 0.9996
+      }
+    },
+    {
+      "index": 838,
+      "headline": "huffpost hill - president impressed his gum keeps its flavor all through the longest day",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.0282,
+        "BiLSTM": 0.0003,
+        "BiLSTM + Attention": 0.0014,
+        "RoBERTa + LoRA": 0.9712,
+        "RoBERTa Full FT": 0.0018
+      }
+    },
+    {
+      "index": 3677,
+      "headline": "in major gaffe, obama forgets to dumb it down",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.8158,
+        "BiLSTM": 0.922,
+        "BiLSTM + Attention": 0.9389,
+        "RoBERTa + LoRA": 0.0138,
+        "RoBERTa Full FT": 0.9815
+      }
+    },
+    {
+      "index": 2533,
+      "headline": "coach's super profound words: 'ballers make plays. dudes are dudes.'",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.0277,
+        "BiLSTM": 0.0046,
+        "BiLSTM + Attention": 0.0148,
+        "RoBERTa + LoRA": 0.0316,
+        "RoBERTa Full FT": 0.9959
+      }
+    },
+    {
+      "index": 3750,
+      "headline": "art-house summer films not to be missed",
+      "true_label": 0,
+      "probs": {
+        "MLP (TF-IDF)": 0.7449,
+        "BiLSTM": 0.9791,
+        "BiLSTM + Attention": 0.7474,
+        "RoBERTa + LoRA": 0.0343,
+        "RoBERTa Full FT": 0.9935
+      }
+    },
+    {
+      "index": 1520,
+      "headline": "sec replay official overturns 'roe v. wade'",
+      "true_label": 1,
+      "probs": {
+        "MLP (TF-IDF)": 0.0436,
+        "BiLSTM": 0.1403,
+        "BiLSTM + Attention": 0.2087,
+        "RoBERTa + LoRA": 0.0384,
+        "RoBERTa Full FT": 0.9929
+      }
+    }
+  ]
+}

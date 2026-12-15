@@ -1,0 +1,155 @@
+{
+  "test_rows": 4276,
+  "preprocessing_ablation": {
+    "aggressive_cleaning": {
+      "description": "Stopword + noktalama + rakam silindi",
+      "val_macro_f1": 0.79535,
+      "test_accuracy": 0.7942,
+      "test_macro_f1": 0.79393
+    },
+    "sarcasm_aware_cleaning": {
+      "description": "Stopword korundu, <num> + ayrik noktalama",
+      "val_macro_f1": 0.86871,
+      "test_accuracy": 0.86389,
+      "test_macro_f1": 0.86367
+    },
+    "f1_gain_sarcasm_aware": 0.06974
+  },
+  "models": [
+    {
+      "model_key": "mlp",
+      "model_name": "MLP (TF-IDF)",
+      "accuracy": 0.86389,
+      "precision": 0.86348,
+      "recall": 0.864,
+      "macro_f1": 0.86367,
+      "roc_auc": 0.93842,
+      "confusion_matrix": [
+        [
+          1933,
+          310
+        ],
+        [
+          272,
+          1761
+        ]
+      ],
+      "val_macro_f1": 0.86871,
+      "total_params": 3856769,
+      "trainable_params": 3856769,
+      "trainable_pct": 100.0,
+      "train_time_sec": 15.28,
+      "peak_vram_mb": 97.14,
+      "disk_size_mb": 15.255,
+      "latency_ms_per_sample": 0.1275
+    },
+    {
+      "model_key": "bilstm",
+      "model_name": "BiLSTM",
+      "accuracy": 0.86623,
+      "precision": 0.86602,
+      "recall": 0.86687,
+      "macro_f1": 0.86611,
+      "roc_auc": 0.94045,
+      "confusion_matrix": [
+        [
+          1915,
+          328
+        ],
+        [
+          244,
+          1789
+        ]
+      ],
+      "val_macro_f1": 0.8752,
+      "total_params": 2286465,
+      "trainable_params": 2286465,
+      "trainable_pct": 100.0,
+      "train_time_sec": 63.74,
+      "peak_vram_mb": 118.49,
+      "disk_size_mb": 8.911,
+      "latency_ms_per_sample": 0.0574
+    },
+    {
+      "model_key": "bilstm_attention",
+      "model_name": "BiLSTM + Attention",
+      "accuracy": 0.86459,
+      "precision": 0.86433,
+      "recall": 0.86414,
+      "macro_f1": 0.86423,
+      "roc_auc": 0.94157,
+      "confusion_matrix": [
+        [
+          1959,
+          284
+        ],
+        [
+          295,
+          1738
+        ]
+      ],
+      "val_macro_f1": 0.87316,
+      "total_params": 2286721,
+      "trainable_params": 2286721,
+      "trainable_pct": 100.0,
+      "train_time_sec": 57.51,
+      "peak_vram_mb": 119.48,
+      "disk_size_mb": 8.913,
+      "latency_ms_per_sample": 0.041
+    },
+    {
+      "model_key": "roberta_lora",
+      "model_name": "RoBERTa + LoRA",
+      "accuracy": 0.91651,
+      "precision": 0.92145,
+      "recall": 0.91404,
+      "macro_f1": 0.91575,
+      "roc_auc": 0.98014,
+      "confusion_matrix": [
+        [
+          2163,
+          80
+        ],
+        [
+          277,
+          1756
+        ]
+      ],
+      "val_macro_f1": 0.91803,
+      "total_params": 125534212,
+      "trainable_params": 887042,
+      "trainable_pct": 0.7066,
+      "train_time_sec": 347.57,
+      "peak_vram_mb": 2300.82,
+      "disk_size_mb": 6.792,
+      "latency_ms_per_sample": 0.5217
+    },
+    {
+      "model_key": "roberta_full_ft",
+      "model_name": "RoBERTa Full FT",
+      "accuracy": 0.93522,
+      "precision": 0.93602,
+      "recall": 0.93431,
+      "macro_f1": 0.93495,
+      "roc_auc": 0.98449,
+      "confusion_matrix": [
+        [
+          2137,
+          106
+        ],
+        [
+          171,
+          1862
+        ]
+      ],
+      "val_macro_f1": 0.93767,
+      "total_params": 124647170,
+      "trainable_params": 124647170,
+      "trainable_pct": 100.0,
+      "train_time_sec": 434.02,
+      "peak_vram_mb": 2461.89,
+      "disk_size_mb": 478.909,
+      "latency_ms_per_sample": 0.4371
+    }
+  ]
+}

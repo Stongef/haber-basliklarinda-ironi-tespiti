@@ -1,0 +1,15 @@
+{
+  "aggressive_cleaning": {
+    "description": "Stopword + noktalama + rakam silindi",
+    "val_macro_f1": 0.79535,
+    "test_accuracy": 0.7942,
+    "test_macro_f1": 0.79393
+  },
+  "sarcasm_aware_cleaning": {
+    "description": "Stopword korundu, <num> + ayrik noktalama",
+    "val_macro_f1": 0.86871,
+    "test_accuracy": 0.86389,
+    "test_macro_f1": 0.86367
+  },
+  "f1_gain_sarcasm_aware": 0.06974
+}

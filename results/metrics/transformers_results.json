@@ -1,0 +1,91 @@
+{
+  "roberta_full_ft": {
+    "model_key": "roberta_full_ft",
+    "model_name": "RoBERTa Full FT",
+    "total_params": 124647170,
+    "trainable_params": 124647170,
+    "trainable_pct": 100.0,
+    "best_val_f1": 0.93767,
+    "train_time_sec": 434.02,
+    "peak_vram_mb": 2461.89,
+    "disk_size_mb": 478.909,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.34368,
+        "val_loss": 0.21145,
+        "val_f1": 0.91805,
+        "val_acc": 0.91883
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.15065,
+        "val_loss": 0.24442,
+        "val_f1": 0.924,
+        "val_acc": 0.92468
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.09175,
+        "val_loss": 0.30227,
+        "val_f1": 0.92892,
+        "val_acc": 0.92959
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.05383,
+        "val_loss": 0.30766,
+        "val_f1": 0.93767,
+        "val_acc": 0.93801
+      }
+    ]
+  },
+  "roberta_lora": {
+    "model_key": "roberta_lora",
+    "model_name": "RoBERTa + LoRA",
+    "total_params": 125534212,
+    "trainable_params": 887042,
+    "trainable_pct": 0.7066,
+    "best_val_f1": 0.91803,
+    "train_time_sec": 347.57,
+    "peak_vram_mb": 2300.82,
+    "disk_size_mb": 6.792,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.43203,
+        "val_loss": 0.28002,
+        "val_f1": 0.88233,
+        "val_acc": 0.88421
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.24764,
+        "val_loss": 0.24088,
+        "val_f1": 0.9074,
+        "val_acc": 0.9083
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.21375,
+        "val_loss": 0.34332,
+        "val_f1": 0.85675,
+        "val_acc": 0.86105
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.18628,
+        "val_loss": 0.21482,
+        "val_f1": 0.91516,
+        "val_acc": 0.91602
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.16696,
+        "val_loss": 0.21371,
+        "val_f1": 0.91803,
+        "val_acc": 0.91883
+      }
+    ]
+  }
+}

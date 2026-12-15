@@ -1,0 +1,16 @@
+# Core Deep Learning (install CUDA build matching your NVIDIA driver, e.g. cu124)
+# pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.4.6
+matplotlib==3.11.2
+seaborn==0.13.2
+gradio==6.33.0
+python-pptx==1.0.2
+python-docx==1.2.0
+requests==2.34.2
+pytest==9.2.0

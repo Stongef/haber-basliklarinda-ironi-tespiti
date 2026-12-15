@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Internal workflow, speaking notes, and draft report formats (only final PDF report is tracked)
+.superpowers/
+docs/superpowers/
+docs/sunum_konusma_metni.*
+docs/teknik_rapor.md
+docs/teknik_rapor.docx
+.gradio/
+
+# Large pretrained / full fine-tuned model weights (too large for Git; reproduce via src/train_transformers.py)
+checkpoints/roberta_base_cache/
+checkpoints/roberta_full_ft/*.safetensors
+checkpoints/roberta_full_ft/*.bin
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
